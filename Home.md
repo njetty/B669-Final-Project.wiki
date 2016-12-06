@@ -34,5 +34,19 @@ Yes, when reading book you tend to be involved in the story and might miss some 
 The given project though efficient in finding the characters, has a lot of junk data due to the erroneous representation of Capitalization of incorrect words being treated as Characters, Some characters had special characters suffixed with the name making the program think that it is a different character and like wise. Also the places are treated as characters. I was not familiar with the book Les Misearbles and it took me a lot of effort to clean up the data. Also I wanted to clean up as much data as possible before giving the gml file as input to the Gephi. So I parsed the gml file based and removed the nodes that are mistakenly identified as characters.
 
 When working on the Les Miserables, I have found the following set of incorrectly identified set of words.
+
 `"A","Rue","Paris","God","Madame","Monsieur","Bishop","English","Jean","Emperor","Rome","Waterloo","Mother","Father","La","Guard","Did","Baron","Latin","Temple","Does","Saint","Je","Europe","Boulevard","V","Hence","Sir","Alas","Pope","Lord","Et","Le","Thou","Sister","Listen","Jesus Christ","Jesus","Death","Enlarge","Empire","Had","Old","Royal","Mon"` 
 
+I have removed these words from the corpus and generated the gml file for Les Miserables. 
+![Les Miserables](https://github.com/njetty/B669-Final-Project/blob/master/les.png)
+
+I have also identified that some of the characters are identified as different characters when they are infact one and the same. For example "Father Fauvent" and "Fauvent" are identified as two separate characters. I have identified such nodes in the gephi and merged them before generating the graph.
+
+When working on the Pride and Prejudice, I have found the following set of words that are incorrectly identified as characters by the program.
+
+`"Mr.","Miss","Kitty","Colonel","Lady","How","Sir","Hertfordshire","Had","Derbyshire","Mamma","God","Esq","Lakes","March","Between","Dear","Pray","Hill","Lord","Long","Heaven","Poor","Madam","Epsom","Console","Scotch","Militia","God","Dearest","Park",'“which'`
+
+I have also identified that some of the characters are identified as different characters when they are infact one and the same. For example "Elizabeth Bennet" and "Miss Bennet" are identified as two separate characters. I have identified such nodes in the gephi and merged them before generating the graph.
+
+After removing these words from the corpus, I have generated the gml for the book.
+![Pride and Prejudice](https://github.com/njetty/B669-Final-Project/blob/master/pnp.png)
