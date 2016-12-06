@@ -51,6 +51,17 @@ I have also identified that some of the characters are identified as different c
 After removing these words from the corpus, I have generated the gml for the book.
 ![Pride and Prejudice](https://github.com/njetty/B669-Final-Project/blob/master/pnp.png)
 
+#### Extra Credit Option 2:
+As part of the Extra Credit Option 2, I have created a data capsule in the Hathi-Trust. Below are the problems that I have faced while working with a data capsule.
+
+1. The creation of data capsule is erratic, most of the times during the initial Starting, the VM's state goes to error and stays like that. I had to delete the capsule and recreate this.
+2. When trying to set up the environment for the book project, the disk space ran out crashing the system. I had to remove some of the installed modules as part of Anaconda to facilitate my environment setup.
+3. When I switched to secure mode and wanted to switch back to Maintenance mode, the VM went in to error state and stayed like that, I was not able to access the VM. I had to delete the capsule and re-do the entire process.
+4. Sometimes the capsule though accessible is not created properly, some of the system commands were not accessible to me occasionally. 
+
+I am currently trying to run the project in the secure mode but due to above limitation the process is still ongoing. 
+
 #### References:
 [1] [Networkx Tutorial](https://networkx.readthedocs.io/en/stable/tutorial/index.html)
+
 [2] [Gephi QuickStart](https://gephi.org/users/quick-start/)
