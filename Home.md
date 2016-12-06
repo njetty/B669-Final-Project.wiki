@@ -61,6 +61,10 @@ As part of the Extra Credit Option 2, I have created a data capsule in the Hathi
 
 I am currently trying to run the project in the secure mode but due to above limitation the process is still ongoing. 
 
+#### Links to PDF Files:
+[Les Miserables](https://github.com/njetty/B669-Final-Project/blob/master/les.pdf)
+[Pride and Prejudice](https://github.com/njetty/B669-Final-Project/blob/master/PNP3.pdf)
+
 #### References:
 [1] [Networkx Tutorial](https://networkx.readthedocs.io/en/stable/tutorial/index.html)
 
