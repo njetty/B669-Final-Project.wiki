@@ -50,3 +50,7 @@ I have also identified that some of the characters are identified as different c
 
 After removing these words from the corpus, I have generated the gml for the book.
 ![Pride and Prejudice](https://github.com/njetty/B669-Final-Project/blob/master/pnp.png)
+
+#### References:
+[1] [Networkx Tutorial](https://networkx.readthedocs.io/en/stable/tutorial/index.html)
+[2] [Gephi QuickStart](https://gephi.org/users/quick-start/)
